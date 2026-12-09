@@ -1,0 +1,1196 @@
+[
+  {
+    "user": "U004",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-01"
+  },
+  {
+    "user": "U008",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-01"
+  },
+  {
+    "user": "U012",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-01"
+  },
+  {
+    "user": "U001",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-02"
+  },
+  {
+    "user": "U004",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-02"
+  },
+  {
+    "user": "U005",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-02"
+  },
+  {
+    "user": "U008",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-02"
+  },
+  {
+    "user": "U009",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-02"
+  },
+  {
+    "user": "U012",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-02"
+  },
+  {
+    "user": "U001",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-03"
+  },
+  {
+    "user": "U002",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-03"
+  },
+  {
+    "user": "U005",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-03"
+  },
+  {
+    "user": "U006",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-03"
+  },
+  {
+    "user": "U009",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-03"
+  },
+  {
+    "user": "U010",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-03"
+  },
+  {
+    "user": "U001",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U002",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U003",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U005",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U006",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U007",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U009",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U010",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U011",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-04"
+  },
+  {
+    "user": "U001",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U002",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U003",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U005",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U006",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U010",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U011",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-05"
+  },
+  {
+    "user": "U002",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-06"
+  },
+  {
+    "user": "U003",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-06"
+  },
+  {
+    "user": "U010",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-06"
+  },
+  {
+    "user": "U011",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-06"
+  },
+  {
+    "user": "U011",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-07"
+  },
+  {
+    "user": "U004",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-08"
+  },
+  {
+    "user": "U008",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-08"
+  },
+  {
+    "user": "U016",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-08"
+  },
+  {
+    "user": "U020",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-08"
+  },
+  {
+    "user": "U024",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-08"
+  },
+  {
+    "user": "U001",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U005",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U013",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U016",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U017",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U020",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U021",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U024",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-09"
+  },
+  {
+    "user": "U002",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U010",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U013",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U014",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U017",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U018",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U022",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-10"
+  },
+  {
+    "user": "U007",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U011",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U013",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U015",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U017",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U018",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U019",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U022",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U023",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-11"
+  },
+  {
+    "user": "U013",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U015",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U017",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U018",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U019",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U022",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U023",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-12"
+  },
+  {
+    "user": "U015",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-13"
+  },
+  {
+    "user": "U019",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-13"
+  },
+  {
+    "user": "U022",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-13"
+  },
+  {
+    "user": "U023",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-13"
+  },
+  {
+    "user": "U019",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-14"
+  },
+  {
+    "user": "U023",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-14"
+  },
+  {
+    "user": "U004",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U008",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U012",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U016",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U020",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U028",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U032",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U036",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-15"
+  },
+  {
+    "user": "U005",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U013",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U017",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U025",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U029",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U032",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U033",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U036",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-16"
+  },
+  {
+    "user": "U010",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U014",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U022",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U025",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U026",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U029",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U030",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U033",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U034",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-17"
+  },
+  {
+    "user": "U019",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U023",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U025",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U026",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U027",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U029",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U030",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U031",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U033",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U034",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U035",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-18"
+  },
+  {
+    "user": "U025",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U026",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U027",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U029",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U030",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U031",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U034",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-19"
+  },
+  {
+    "user": "U026",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-20"
+  },
+  {
+    "user": "U027",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-20"
+  },
+  {
+    "user": "U031",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-20"
+  },
+  {
+    "user": "U034",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-20"
+  },
+  {
+    "user": "U031",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-21"
+  },
+  {
+    "user": "U016",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U020",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U024",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U028",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U032",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U040",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U044",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U048",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-22"
+  },
+  {
+    "user": "U025",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U029",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U037",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U040",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U041",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U044",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U045",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U048",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-23"
+  },
+  {
+    "user": "U026",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U034",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U037",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U038",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U041",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U042",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U045",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U046",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-24"
+  },
+  {
+    "user": "U007",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U015",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U031",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U035",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U037",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U038",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U039",
+    "segment": "Enterprise",
+    "event": "signup",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U041",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U043",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U045",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U046",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U047",
+    "segment": "Self-serve",
+    "event": "signup",
+    "date": "2026-10-25"
+  },
+  {
+    "user": "U037",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U038",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U039",
+    "segment": "Enterprise",
+    "event": "activated",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U041",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U043",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U046",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U047",
+    "segment": "Self-serve",
+    "event": "activated",
+    "date": "2026-10-26"
+  },
+  {
+    "user": "U038",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-27"
+  },
+  {
+    "user": "U039",
+    "segment": "Enterprise",
+    "event": "created_project",
+    "date": "2026-10-27"
+  },
+  {
+    "user": "U043",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-27"
+  },
+  {
+    "user": "U046",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-27"
+  },
+  {
+    "user": "U047",
+    "segment": "Self-serve",
+    "event": "created_project",
+    "date": "2026-10-27"
+  },
+  {
+    "user": "U043",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-28"
+  },
+  {
+    "user": "U047",
+    "segment": "Self-serve",
+    "event": "paid",
+    "date": "2026-10-28"
+  },
+  {
+    "user": "U028",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-29"
+  },
+  {
+    "user": "U032",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-29"
+  },
+  {
+    "user": "U036",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-10-29"
+  },
+  {
+    "user": "U040",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-29"
+  },
+  {
+    "user": "U044",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-29"
+  },
+  {
+    "user": "U021",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-10-30"
+  },
+  {
+    "user": "U025",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-30"
+  },
+  {
+    "user": "U037",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-30"
+  },
+  {
+    "user": "U041",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-30"
+  },
+  {
+    "user": "U014",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-31"
+  },
+  {
+    "user": "U030",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-10-31"
+  },
+  {
+    "user": "U038",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-31"
+  },
+  {
+    "user": "U046",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-10-31"
+  },
+  {
+    "user": "U035",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-01"
+  },
+  {
+    "user": "U043",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-01"
+  },
+  {
+    "user": "U047",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-01"
+  },
+  {
+    "user": "U028",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-05"
+  },
+  {
+    "user": "U040",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-05"
+  },
+  {
+    "user": "U044",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-05"
+  },
+  {
+    "user": "U048",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-11-05"
+  },
+  {
+    "user": "U045",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-11-06"
+  },
+  {
+    "user": "U035",
+    "segment": "Self-serve",
+    "event": "active",
+    "date": "2026-11-08"
+  },
+  {
+    "user": "U042",
+    "segment": "Enterprise",
+    "event": "active",
+    "date": "2026-11-14"
+  }
+]
