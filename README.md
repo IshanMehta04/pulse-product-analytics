@@ -2,6 +2,18 @@
 
 A working, dependency-free product portfolio prototype.
 
+![Pulse — sample analysis preview](docs/sample-analysis.svg)
+
+*Illustrative visualization of the included synthetic dataset, not a live application screenshot.*
+
+**Validation:** 5/5 automated core checks passed. [See the test plan](docs/QA.md) for remaining validation.
+
+## Example product decision
+
+Of 48 synthetic signups, 42 activated, 31 created a project and 21 paid. The project-to-paid stage has the largest relative drop-off (67.7% step conversion). Investigate that transition; the sample does not establish a causal explanation.
+
+**Decision to explore:** Investigate project creation → paid conversion before scaling acquisition.
+
 ## Product problem
 PMs need to identify the step losing users and distinguish early engagement problems from acquisition problems.
 
